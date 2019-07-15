@@ -1,6 +1,6 @@
-# 单机版搭建 #
+# 单机版搭建 
 官网下载:http://atlas.apache.org/Downloads.html
-##1. 编译源码  ##
+##1. 编译源码  
 
 - 1)环境准备，jdk1.8以上，maven3.5(maven安装https://maven.apache.org/install.html)以上
 - 2)编译前，修改pom.xml中一个jar包版本由3.0.1版本改为3.0.5版本，否则会报错
@@ -19,7 +19,7 @@
 - 4)打包完成后的jar包位于目录：\apache-atlas-sources-1.1.0\distro\target 中
 
 
-##2.安装  ##
+##2.安装  
 - 1)cp /root/apache-atlas/apache-atlas-sources-1.0.0/distro/target/apache-atlas-1.0.0-bin.tar.gz /opt/apache-atlas
 - 2)cd /opt/apache-atlas && tar -zxvf apache-atlas-1.0.0-bin.tar.gz
 - 3)cd bin 
@@ -29,7 +29,7 @@
 看到这个，恭喜你，启动成功了。
 - 6)python2.7 quick_start.py管理界面登录入口 http://localhost:21000 用户名：admin 密码：admin 
 
-##3.hive hook 部署  ##
+##3.hive hook 部署  
 修改atlas-application.properties
 相关配置 配置文件位于：$ATLAS_HOME/conf/atlas-application.properties
 添加如下配置：
@@ -48,7 +48,7 @@
 ![](https://i.imgur.com/5cCjkay.png)
 ![](https://i.imgur.com/ixnQWAc.png)
 重启服务hiveserver2服务，完工。
-##4.当中遇到的异常： ##
+##4.当中遇到的异常： 
 - ERROR:LifecyclePhaseNotFoundException
 解决：
 mvn install
@@ -64,5 +64,5 @@ mvn org.apache.maven.plugins:maven-compiler-plugin:2.0.2:compile
 - ERROR: No sample data added to Apache Atlas Server
 解决：要先python2.7  atlas_start.py 
 
-##5.注意点： ##
+##5.注意点： 
 - 版本jdk1.8,python2.7
