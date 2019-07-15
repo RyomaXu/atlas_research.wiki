@@ -2,7 +2,7 @@
 官网下载:http://atlas.apache.org/Downloads.html
 ## 1. 编译源码  
 
-- 1)环境准备，jdk1.8以上，maven3.5(maven安装https://maven.apache.org/install.html)以上
+- 1)环境准备，jdk1.8以上，maven3.5(maven安装 https://maven.apache.org/install.html )以上
 - 2)编译前，修改pom.xml中一个jar包版本由3.0.1版本改为3.0.5版本，否则会报错
 `<plugin>
     <groupId>org.codehaus.mojo</groupId>
