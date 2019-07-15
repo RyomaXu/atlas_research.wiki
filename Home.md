@@ -9,7 +9,7 @@
     <artifactId>findbugs-maven-plugin</artifactId>
     <version>3.0.5</version>
 </plugin> `
--3)
+- 3)
 
 		1. tar -zxf apache-atlas-1.0.0-sources.tar.gz   解压
 		2. cd apache-atlas-sources-1.0.0/ 
